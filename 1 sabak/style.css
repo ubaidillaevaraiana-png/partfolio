@@ -1,0 +1,22 @@
+.card {
+    border: 2px salid black;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+.card img {
+    background-color: lightcoral;
+    width: 300px;
+}
+.europe {
+    background-color: rgb(4, 5, 4);
+    color: aliceblue;
+}
+.cards {
+    /* background-color: lightskyblue; */
+    
+}
+.centralAsia{
+    background-color: rgb(8, 14, 12);
+    color: aliceblue;
+}

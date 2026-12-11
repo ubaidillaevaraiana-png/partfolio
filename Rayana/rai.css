@@ -1,0 +1,321 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.contoiner{
+    width: 92%;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+
+}
+body{
+   font-family: "Work Sans", sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+    /* background-color: aqua; */
+}
+.nav-logo h3{
+    font-weight: 500;
+    font-size: 25px;
+    margin-left: 6px;  
+}
+.nav-logo img{
+    width: 50px;
+}
+/* links */
+.nav-links{
+    display: flex;
+    align-items: center;
+}
+.nav-links li {
+    text-decoration: none;
+    list-style: none;margin-left: 40px;
+    font-weight: 600;
+    font-size: 18px;
+    /* background-color: aqua; */
+}
+/* hero-block */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-text{
+    width:40%;
+    
+
+}
+.hero h4{
+    font-weight: 600;
+    font-size: 25px;
+}
+.hero-text h1{
+    font-weight: 600;
+    font-size: 50px;
+    margin: 10px 0;
+}
+.hero-text h1 span{
+    color:#0077FF;
+    font-size: 60px;
+}
+.hero-text p{
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 40px;
+
+}
+.hero-btns button{
+    font-size: 20px;
+    font-weight: 600;
+    background-color: aliceblue;
+    color: #0077FF;
+    padding: 13px 40px;
+    border: 2px solid #0077FF ;
+    border-radius: 50px;
+}
+.hero-btns button img{
+    width: 18px;
+    margin-left: 10px;
+    
+}
+.hero-btns button:hover{
+    background-color: #0077FF;
+    color: aliceblue;
+}
+.hero-img{
+    width: 45%;
+}
+.hero-img img{
+    width: 100%;
+}
+/* services */
+.services {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.services-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.services-title h4{
+    font-weight: 600;
+    font-size: 20px;
+    text-transform:uppercase ;
+    color: #0077FF;
+}
+.services-title h2{
+    font-weight: 700;
+    font-size: 50px;
+    text-transform: capitalize;
+    margin: 15px 0;
+}
+.services-title h2 span{
+    color: #0077FF;
+}
+.services-title p{
+    font-weight: 400;
+    font-size: 18px;
+    width: 54%;
+    text-align: center;
+}
+.services-cards{
+  display: flex;
+  justify-content: space-between;
+  /* background-color: darkcyan; */
+}
+.services-card{
+    width: 400px;
+    border: 2px solid whitesmoke;
+    padding: 30PX 30px 45px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+}
+.services-card img{
+    width: 75px;
+}
+.services-card h3{
+    font-weight: 700;
+    font-size: 25px;
+    margin: 10px 0;
+}
+.services-card a{
+    margin-top: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+.services-card a img{
+    width: 20px;
+    margin-left: 10px;
+    margin-top: 7px;
+    display: inline-block;
+}
+.services-card:hover{
+    background-color: #0077FF;
+}
+.services-card:hover h3,
+.services-card:hover p,
+.services-card:hover a span{
+    color:white;
+
+}
+/* milestones */
+.milestones{
+    background-color: #0077FF;
+    padding: 100px 0 15px;
+}
+.milestones h4{
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-align: center;
+}
+.milestones h2{
+    font-weight: 700;
+    font-size: 45px;
+    margin: 24px 0 70px;
+    color: white;
+    text-align: center;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+}
+.milestone-card{
+    width: 290px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+.milestone-card h3{
+    font-weight: 700;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.milestone-card p{
+    font-weight: 700;
+    font-size: 20px;
+}
+/* raiana */
+.rai-1 h4{
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #0077FF;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 10px;
+}
+.rai-1 h2{
+    font-weight: 700;
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 50px;
+    
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.card-1{
+    width: 297px;
+    border-radius: 15px;
+    border: 1px solid #DDDDDD;
+    background-color: white;
+    padding: 30px 20px;
+    justify-content: space-between;
+    
+
+}
+.rai{
+    width: 150px;
+    height: 150px;
+    margin: 15px 50px 50px ;
+
+}
+.card-1 p{
+    width: 200px;
+    margin: 15px;
+}
+.card-1 h4{
+    font-weight: 600;
+    text-align: center;
+}
+.card-1 span{
+    margin: 100px 50px;
+    
+} 
+.card-1:hover{
+    background-color: #0077FF;
+    color:white;
+} 
+.boor{
+    background-color: #0077FF;
+    padding: 15px;
+}
+.boox.contoiner{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 50px;
+}
+.booi{
+    display: flex;
+    text-align: center;
+}
+.booi h3{
+    width: 119px;
+    height: 25px;
+    font-weight: 600;
+    font-size: 25px;
+    margin-top: 10px;
+    color: #FFFFFF;
+
+}
+.booi p{
+    width: 400px;
+    margin-top: 20px;
+    color: #79B2F2;
+
+}
+.booi img{
+    width: 50px;
+    height: 50px;
+}
+.booz p{
+    width: 132px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #79B2F2;
+}
+.booz img{
+    width: 30px;
+    height: 30px;
+}
+.booz{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+main{
+    margin: 20px;
+    padding: 60px;
+    
+}
+
+ 
+
+
+    
+    
